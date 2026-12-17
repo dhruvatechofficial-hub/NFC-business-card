@@ -1,0 +1,42 @@
+{
+  "people": [
+    {
+      "slug": "rajan",
+      "name": "Rajan Lamichhane",
+      "role": "Chief Executive Officer",
+      "org": "Dhruva Tech",
+      "photo": "https://www.dhruvatech.com.np/images/team/rajan-lamichhane.jpg",
+      "location": "Pokhara, Nepal",
+      "bio": "",
+      "contact": {
+        "phone": "",
+        "email": "rajanlami8@gmail.com",
+        "whatsapp": ""
+      },
+      "links": [
+        { "type": "website", "label": "Portfolio", "url": "https://www.rajan-lamichhane.com.np/" },
+        { "type": "linkedin", "label": "LinkedIn", "url": "https://linkedin.com/in/rajan0/" },
+        { "type": "github", "label": "GitHub", "url": "https://github.com/Rajan8" },
+        { "type": "dhruva", "label": "Dhruva Tech", "url": "https://www.dhruvatech.com.np/" }
+      ]
+    },
+    {
+      "slug": "ritushwar",
+      "name": "Ritushwar Neupane",
+      "role": "Chief Operating Officer",
+      "org": "Dhruva Tech",
+      "photo": "https://www.dhruvatech.com.np/images/team/ritushwar-neupane.jpg",
+      "location": "Pokhara, Nepal",
+      "bio": "",
+      "contact": {
+        "phone": "",
+        "email": "ritushworneupane@gmail.com",
+        "whatsapp": ""
+      },
+      "links": [
+        { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/ritushwar-neupane/" },
+        { "type": "dhruva", "label": "Dhruva Tech", "url": "https://www.dhruvatech.com.np/" }
+      ]
+    }
+  ]
+}

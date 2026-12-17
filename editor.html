@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Editor · Dhruva Tech contacts</title>
+<meta name="robots" content="noindex" />
+<link rel="icon" href="logo.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Geist:wght@400;500;600;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="editor.css" />
+</head>
+<body class="editor">
+<header class="ed-top">
+  <div class="ed-brand"><span id="brand"></span><span class="ed-divider" aria-hidden="true"></span><span class="ed-app">Contact editor</span></div>
+  <div class="ed-actions">
+    <span id="dirty" class="pill" hidden>Unpublished changes</span>
+    <button id="btn-open" class="btn" type="button">Open preview</button>
+    <button id="btn-copy" class="btn" type="button">Copy JSON</button>
+    <button id="btn-download" class="btn btn-primary" type="button">Download people.json</button>
+  </div>
+</header>
+
+<p class="ed-note">
+  Changes save as a draft in this browser only. To publish them, download <code>people.json</code>, replace the file in the website folder and redeploy.
+  <button id="btn-discard" class="linklike" type="button">Discard draft</button>
+</p>
+
+<div class="ed-grid">
+  <nav class="ed-people" aria-label="People">
+    <h2 class="ed-h">People</h2>
+    <ul id="people-list"></ul>
+    <button id="btn-add" class="btn btn-add" type="button">+ Add person</button>
+  </nav>
+
+  <form id="person-form" class="ed-form" autocomplete="off" novalidate></form>
+
+  <section class="ed-preview" aria-label="Live preview">
+    <h2 class="ed-h">Live preview</h2>
+    <div class="phone"><div class="phone-screen"><div id="preview" class="page"></div><div id="preview-footer"></div></div></div>
+  </section>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+<script src="editor.js"></script>
+</body>
+</html>

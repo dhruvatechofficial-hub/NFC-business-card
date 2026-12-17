@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dhruva Tech contacts</title>
+<meta name="description" content="Contact pages for Dhruva Tech people." />
+<meta name="theme-color" content="#f7f9fc" />
+<link rel="icon" href="logo.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Geist:wght@400;500;600;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main id="app" class="page" aria-live="polite"></main>
+<script src="app.js"></script>
+<script>
+(async () => {
+  const root = document.getElementById('app');
+  document.body.append(DT.footer());
+  try {
+    const { data, draft } = await DT.loadPeople();
+    const people = data.people || [];
+    const qs = new URLSearchParams(location.search);
+    const keep = draft ? '&draft=1' : '';
+
+    // ?p=slug always works; /slug works when the host rewrites paths to index.html
+    let slug = qs.get('p');
+    if (!slug) {
+      const seg = decodeURIComponent(location.pathname.split('/').filter(Boolean).pop() || '');
+      if (people.some((p) => p.slug === seg)) slug = seg;
+    }
+
+    if (draft) root.before(DT.h('p', { class: 'draft-note' }, 'Draft preview: only you can see these changes.'));
+
+    if (!slug) {
+      root.replaceChildren(DT.renderDirectory(people, keep));
+      return;
+    }
+    const person = people.find((p) => p.slug === slug);
+    if (!person) {
+      root.replaceChildren(DT.message('Not found', 'There is no contact card at this address.', 'Back to contacts', './' + (draft ? '?draft=1' : '')));
+      return;
+    }
+    document.title = person.name + ' · Dhruva Tech';
+    root.replaceChildren(DT.renderProfile(person));
+  } catch (e) {
+    root.replaceChildren(DT.message('Something went wrong', e.message));
+  }
+})();
+</script>
+</body>
+</html>
