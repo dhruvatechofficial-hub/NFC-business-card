@@ -7,17 +7,30 @@
       "org": "Dhruva Tech",
       "photo": "https://www.dhruvatech.com.np/images/team/rajan-lamichhane.jpg",
       "location": "Pokhara, Nepal",
-      "bio": "",
       "contact": {
-        "phone": "",
-        "email": "rajanlami8@gmail.com",
-        "whatsapp": ""
+        "email": "rajanlami8@gmail.com"
       },
       "links": [
-        { "type": "website", "label": "Portfolio", "url": "https://www.rajan-lamichhane.com.np/" },
-        { "type": "linkedin", "label": "LinkedIn", "url": "https://linkedin.com/in/rajan0/" },
-        { "type": "github", "label": "GitHub", "url": "https://github.com/Rajan8" },
-        { "type": "dhruva", "label": "Dhruva Tech", "url": "https://www.dhruvatech.com.np/" }
+        {
+          "type": "website",
+          "label": "Portfolio",
+          "url": "https://www.rajan-lamichhane.com.np/"
+        },
+        {
+          "type": "linkedin",
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/rajan0/"
+        },
+        {
+          "type": "github",
+          "label": "GitHub",
+          "url": "https://github.com/Rajan8"
+        },
+        {
+          "type": "dhruva",
+          "label": "Dhruva Tech",
+          "url": "https://www.dhruvatech.com.np/"
+        }
       ]
     },
     {
@@ -27,15 +40,49 @@
       "org": "Dhruva Tech",
       "photo": "https://www.dhruvatech.com.np/images/team/ritushwar-neupane.jpg",
       "location": "Pokhara, Nepal",
-      "bio": "",
       "contact": {
-        "phone": "",
-        "email": "ritushworneupane@gmail.com",
-        "whatsapp": ""
+        "email": "ritushworneupane@gmail.com"
       },
       "links": [
-        { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/ritushwar-neupane/" },
-        { "type": "dhruva", "label": "Dhruva Tech", "url": "https://www.dhruvatech.com.np/" }
+        {
+          "type": "linkedin",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/ritushwar-neupane/"
+        },
+        {
+          "type": "dhruva",
+          "label": "Dhruva Tech",
+          "url": "https://www.dhruvatech.com.np/"
+        }
+      ]
+    },
+    {
+      "slug": "https-dhruvatechofficial-hub-github-io-nfc-business-card-p-raghunath-wagle",
+      "name": "Raghunath Wagle",
+      "role": "Passionate TV Journalist & Creative Content Writer",
+      "org": "I am Responsible",
+      "location": "Pokhara, Nepal",
+      "contact": {
+        "phone": "+9779856038316",
+        "email": "raghukoemail@gmail.com",
+        "whatsapp": "+9779856038316"
+      },
+      "links": [
+        {
+          "type": "website",
+          "label": "Website",
+          "url": "www.raghunathwagle.com.np"
+        },
+        {
+          "type": "facebook",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/share/1AMhBEVbB0/"
+        },
+        {
+          "type": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/raghuwagle/"
+        }
       ]
     }
   ]
